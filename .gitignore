@@ -1,0 +1,26 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Build folders
+[Dd]ebug/
+[Rr]elease/
+
+# Node / React
+node_modules/
+dist/
+.env
+.env.local
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Secrets / config
+appsettings.Production.json
+*.key
+*.pem
+*.pfx

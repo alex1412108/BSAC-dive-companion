@@ -1,0 +1,6 @@
+@BSAC_dive_companion_HostAddress = http://localhost:5112
+
+GET {{BSAC_dive_companion_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
